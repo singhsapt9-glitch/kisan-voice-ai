@@ -1,0 +1,19 @@
+class: FertilizerPlan
+fields:
+  cropKey: String               # ਜਿਵੇਂ wheat
+  cropName: String              # ਚੁਣੀ ਹੋਈ ਭਾਸ਼ਾ ਵਿੱਚ ਫਸਲ ਦਾ ਨਾਮ
+  language: String              # en | hi | pa
+  acres: double                 # ਕਿੱਲਿਆਂ (ਏਕੜ) ਦੀ ਗਿਣਤੀ
+
+  ureaKgPerAcre: double         # ਪ੍ਰਤੀ ਏਕੜ ਯੂਰੀਆ (ਕਿੱਲੋ)
+  dapKgPerAcre: double          # ਪ੍ਰਤੀ ਏਕੜ ਡੀ.ਏ.ਪੀ. (ਕਿੱਲੋ)
+  potashKgPerAcre: double       # ਪ੍ਰਤੀ ਏਕੜ ਪੋਟਾਸ਼ (ਕਿੱਲੋ)
+
+  ureaKgTotal: double           # ਸਾਰੇ ਏਕੜਾਂ ਲਈ ਕੁੱਲ
+  dapKgTotal: double
+  potashKgTotal: double
+
+  notes: List<String>           # ਸਲਾਹ ਦੀਆਂ ਲਾਈਨਾਂ (ਸਕਰੀਨ 'ਤੇ ਦਿਖਾਉਣ ਲਈ)
+  replyText: String             # ਬੋਲਣ ਵਾਲਾ ਛੋਟਾ ਜਵਾਬ
+  audio: ByteData?              # Gnani TTS ਦੀ ਆਡੀਓ (null ਹੋਵੇ ਤਾਂ ਫ਼ੋਨ ਦੀ ਆਵਾਜ਼)
+  audioMimeType: String?

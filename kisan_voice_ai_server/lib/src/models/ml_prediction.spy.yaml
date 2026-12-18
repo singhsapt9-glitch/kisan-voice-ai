@@ -1,0 +1,7 @@
+class: MlPrediction
+fields:
+  cropKey: String        # ਡਾਟਾਸੈੱਟ ਦਾ ਲੇਬਲ, ਜਿਵੇਂ rice
+  cropNameEn: String
+  cropNameHi: String
+  cropNamePa: String
+  confidence: int        # 0-100, ਦਰੱਖ਼ਤਾਂ ਦੀਆਂ ਵੋਟਾਂ ਦਾ ਔਸਤ

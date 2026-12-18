@@ -1,0 +1,13 @@
+name: _
+publish_to: none
+
+environment:
+  sdk: '^3.12.2'
+
+workspace:
+  - kisan_voice_ai_client
+  - kisan_voice_ai_server
+  - kisan_voice_ai_flutter
+dependencies:
+  http: ^1.7.0
+

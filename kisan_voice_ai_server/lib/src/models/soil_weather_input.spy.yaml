@@ -1,0 +1,10 @@
+
+class: SoilWeatherInput
+fields:
+  nitrogen: double        # kg/ha
+  phosphorus: double      # kg/ha
+  potassium: double       # kg/ha
+  temperature: double     # °C
+  rainfall: double        # mm (seasonal)
+  latitude: double?
+  longitude: double?

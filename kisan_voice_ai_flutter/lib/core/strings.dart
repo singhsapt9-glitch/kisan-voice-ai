@@ -1,0 +1,136 @@
+import  'package:flutter/foundation.dart';
+
+/// ਐਪ ਦੀ ਮੌਜੂਦਾ ਭਾਸ਼ਾ: 'pa' | 'hi' | 'en'
+/// ਡਿਫ਼ਾਲਟ ਪੰਜਾਬੀ ਹੈ। ਸਕਰੀਨ 'ਤੇ ਭਾਸ਼ਾ ਬਟਨ ਇਹੀ ਮੁੱਲ ਬਦਲਦਾ ਹੈ।
+final ValueNotifier<String> appLang = ValueNotifier<String>('pa');
+
+const Map<String, Map<String, String>> _t = {
+  'en': {
+    'appTitle': 'Kisan Voice AI',
+    'fieldInputs': 'Soil & weather',
+    'nitrogen': 'Nitrogen (N)',
+    'phosphorus': 'Phosphorus (P)',
+    'potassium': 'Potassium (K)',
+    'temperature': 'Temperature',
+    'rainfall': 'Rainfall',
+    'getLocation': 'Get my location',
+    'locating': 'Finding location…',
+    'locationFail': 'Location unavailable',
+    'recommend': 'Recommend crop',
+    'history': 'My past advice',
+    'micIdle': 'Tap and ask by voice',
+    'micRecording': 'Listening… tap to stop',
+    'listen': 'Listen',
+    'bestCrop': 'Best crop for you:',
+    'topCrops': 'Top 3 crops',
+    'fit': 'Fit',
+    'noHistory': 'No saved advice yet',
+    'error': 'Something went wrong',
+    'voiceNotReady':
+        'Gnani voice is not connected yet. Using the values on screen.',
+    'micDenied': 'Microphone permission needed',
+  
+      'fertTitle': 'Fertilizer per acre',
+    'fertCrop': 'Crop',
+    'acres': 'Acres',
+    'calculate': 'Calculate',
+    'urea': 'Urea',
+    'dap': 'DAP',
+    'potash': 'Potash',
+    'kg': 'kg',
+    'perAcre': 'per acre',
+    'total': 'Total',
+    'bags': 'bags',
+    'fertButton': 'Fertilizer calculator', 'mlTitle': 'ML second opinion',
+    'mlNote':
+        'A Random Forest model trained on a public crop dataset. It may not cover all local crops, so treat it as a second opinion only.',
+    'mlConfidence': 'confidence',},
+  'hi': {
+    'appTitle': 'किसान वॉइस AI',
+    'fieldInputs': 'मिट्टी और मौसम',
+    'nitrogen': 'नाइट्रोजन (N)',
+    'phosphorus': 'फॉस्फोरस (P)',
+    'potassium': 'पोटाश (K)',
+    'temperature': 'तापमान',
+    'rainfall': 'बारिश',
+    'getLocation': 'मेरी लोकेशन लें',
+    'locating': 'लोकेशन ढूंढ रहे हैं…',
+    'locationFail': 'लोकेशन नहीं मिली',
+    'recommend': 'फसल बताएं',
+    'history': 'पुरानी सलाह',
+    'micIdle': 'दबाकर आवाज़ से पूछें',
+    'micRecording': 'सुन रहा हूं… रोकने के लिए दबाएं',
+    'listen': 'सुनें',
+    'bestCrop': 'आपके लिए सबसे अच्छी फसल:',
+    'topCrops': 'शीर्ष 3 फसलें',
+    'fit': 'मेल',
+    'noHistory': 'अभी कोई सलाह सेव नहीं है',
+    'error': 'कुछ गलत हो गया',
+    'voiceNotReady':
+        'Gnani आवाज़ अभी जुड़ी नहीं है। स्क्रीन की वैल्यू इस्तेमाल हो रही हैं।',
+    'micDenied': 'माइक की अनुमति चाहिए',
+        'fertTitle': 'प्रति एकड़ खाद',
+    'fertCrop': 'फसल',
+    'acres': 'एकड़',
+    'calculate': 'हिसाब लगाएं',
+    'urea': 'यूरिया',
+    'dap': 'डीएपी',
+    'potash': 'पोटाश',
+    'kg': 'किलो',
+    'perAcre': 'प्रति एकड़',
+    'total': 'कुल',
+    'bags': 'बोरी',
+    'fertButton': 'खाद का हिसाब','mlTitle': 'ML की दूसरी राय',
+    'mlNote':
+        'यह एक सार्वजनिक फसल डेटासेट पर सिखाए गए Random Forest मॉडल की राय है। हो सकता है यह सभी स्थानीय फसलों को न जानता हो, इसलिए इसे सिर्फ़ दूसरी राय समझें।',
+    'mlConfidence': 'भरोसा',
+  },
+  'pa': {
+    'appTitle': 'ਕਿਸਾਨ ਵਾਇਸ AI',
+    'fieldInputs': 'ਮਿੱਟੀ ਤੇ ਮੌਸਮ',
+    'nitrogen': 'ਨਾਈਟ੍ਰੋਜਨ (N)',
+    'phosphorus': 'ਫਾਸਫੋਰਸ (P)',
+    'potassium': 'ਪੋਟਾਸ਼ (K)',
+    'temperature': 'ਤਾਪਮਾਨ',
+    'rainfall': 'ਮੀਂਹ',
+    'getLocation': 'ਮੇਰੀ ਲੋਕੇਸ਼ਨ ਲਓ',
+    'locating': 'ਲੋਕੇਸ਼ਨ ਲੱਭ ਰਹੇ ਹਾਂ…',
+    'locationFail': 'ਲੋਕੇਸ਼ਨ ਨਹੀਂ ਮਿਲੀ',
+    'recommend': 'ਫਸਲ ਦੱਸੋ',
+    'history': 'ਪੁਰਾਣੀ ਸਲਾਹ',
+    'micIdle': 'ਦਬਾ ਕੇ ਆਵਾਜ਼ ਨਾਲ ਪੁੱਛੋ',
+    'micRecording': 'ਸੁਣ ਰਿਹਾ ਹਾਂ… ਰੋਕਣ ਲਈ ਦਬਾਓ',
+    'listen': 'ਸੁਣੋ',
+    'bestCrop': 'ਤੁਹਾਡੇ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ ਫਸਲ:',
+    'topCrops': 'ਸਿਖਰਲੀਆਂ 3 ਫਸਲਾਂ',
+    'fit': 'ਮੇਲ',
+    'noHistory': 'ਹਾਲੇ ਕੋਈ ਸਲਾਹ ਸੁਰੱਖਿਅਤ ਨਹੀਂ',
+    'error': 'ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ',
+    'voiceNotReady':
+        'Gnani ਆਵਾਜ਼ ਹਾਲੇ ਜੁੜੀ ਨਹੀਂ। ਸਕਰੀਨ ਦੀਆਂ ਕੀਮਤਾਂ ਵਰਤ ਰਹੇ ਹਾਂ।',
+    'micDenied': 'ਮਾਈਕ ਦੀ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ',
+        'fertTitle': 'ਪ੍ਰਤੀ ਏਕੜ ਖਾਦ',
+    'fertCrop': 'ਫਸਲ',
+    'acres': 'ਏਕੜ',
+    'calculate': 'ਹਿਸਾਬ ਲਾਓ',
+    'urea': 'ਯੂਰੀਆ',
+    'dap': 'ਡੀਏਪੀ',
+    'potash': 'ਪੋਟਾਸ਼',
+    'kg': 'ਕਿੱਲੋ',
+    'perAcre': 'ਪ੍ਰਤੀ ਏਕੜ',
+    'total': 'ਕੁੱਲ',
+    'bags': 'ਬੋਰੀਆਂ',
+    'fertButton': 'ਖਾਦ ਦਾ ਹਿਸਾਬ', 'mlTitle': 'ML ਦੀ ਦੂਜੀ ਰਾਇ',
+    'mlNote':
+        'ਇਹ ਜਨਤਕ ਫਸਲ ਡਾਟਾਸੈੱਟ ਉੱਤੇ ਸਿਖਾਏ Random Forest ਮਾਡਲ ਦੀ ਰਾਇ ਹੈ। ਹੋ ਸਕਦਾ ਹੈ ਇਹ ਸਾਰੀਆਂ ਸਥਾਨਕ ਫਸਲਾਂ ਨੂੰ ਨਾ ਜਾਣਦਾ ਹੋਵੇ, ਇਸ ਲਈ ਇਸਨੂੰ ਸਿਰਫ਼ ਦੂਜੀ ਰਾਇ ਸਮਝੋ।',
+    'mlConfidence': 'ਭਰੋਸਾ',
+  },
+};
+
+/// ਕਿਸੇ ਵੀ ਲੇਬਲ ਦਾ ਮੌਜੂਦਾ ਭਾਸ਼ਾ ਵਿੱਚ ਟੈਕਸਟ ਦਿੰਦੀ ਹੈ।
+/// [lang] ਨਾ ਦਿੱਤੀ ਜਾਵੇ ਤਾਂ appLang ਵਰਤੀ ਜਾਂਦੀ ਹੈ।
+/// ਜੇ ਕੋਈ ਸ਼ਬਦ ਨਾ ਮਿਲੇ ਤਾਂ ਅੰਗਰੇਜ਼ੀ ਵਾਲਾ ਦਿਖਦਾ ਹੈ।
+String tr(String key, [String? lang]) {
+  final l = lang ?? appLang.value;
+  return _t[l]?[key] ?? _t['en']![key] ?? key;
+}

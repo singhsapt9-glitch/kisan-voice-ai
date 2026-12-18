@@ -1,0 +1,26 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+crop:
+  - recommend:
+  - history:
+fertilizer:
+  - plan:
+ml:
+  - predict:
+voice:
+  - askByVoice:
+greeting:
+  - hello:

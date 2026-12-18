@@ -1,0 +1,7 @@
+class: VoiceReply
+fields:
+  transcript: String          # Gnani STT ਤੋਂ ਮਿਲਿਆ ਕਿਸਾਨ ਦਾ ਸਵਾਲ
+  replyText: String           # ਬੋਲ ਕੇ ਸੁਣਾਉਣ ਵਾਲਾ ਜਵਾਬ (ਟੈਕਸਟ)
+  audio: ByteData?            # Gnani TTS ਦੀ ਆਡੀਓ (null ਹੋਵੇ ਤਾਂ ਫ਼ੋਨ ਦੀ ਆਵਾਜ਼ ਵਰਤੋ)
+  audioMimeType: String?      # ਜਿਵੇਂ audio/mpeg
+  query: FarmerQuery          # ਡਾਟਾਬੇਸ ਵਿੱਚ ਸੇਵ ਹੋਈ ਸਲਾਹ (ਨਤੀਜਾ ਸਕਰੀਨ ਇਸੇ ਨੂੰ ਦਿਖਾਏਗੀ)

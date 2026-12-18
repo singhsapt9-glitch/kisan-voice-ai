@@ -1,0 +1,19 @@
+class: FarmerQuery
+table: farmer_query
+fields:
+  deviceId: String
+  createdAt: DateTime
+  language: String            # en | hi | pa
+  latitude: double?
+  longitude: double?
+  nitrogen: double
+  phosphorus: double
+  potassium: double
+  temperature: double
+  rainfall: double
+  transcript: String?         # filled by the voice flow in Step 4
+  topCrop: String
+  recommendations: List<CropRecommendation>
+indexes:
+  farmer_query_device_idx:
+    fields: deviceId, createdAt

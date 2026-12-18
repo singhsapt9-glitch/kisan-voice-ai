@@ -1,0 +1,8 @@
+class: CropRecommendation
+fields:
+  cropKey: String
+  cropNameEn: String
+  cropNameHi: String
+  cropNamePa: String
+  score: int                  # 0-100 fit score
+  reasons: List<String>       # in the requested language
