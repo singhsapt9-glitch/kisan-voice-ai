@@ -1,7 +1,7 @@
 # 🌾 Kisan Voice AI (ਕਿਸਾਨ ਵਾਇਸ ਏ.ਆਈ.)
 
 **Kisan Voice AI** is a multilingual, voice-first agricultural assistant built for **LightHouse Hackathon**. It empowers farmers in Punjab and North India to get instant crop recommendations and per-acre fertilizer calculations in **Punjabi, Hindi, and English**—with zero typing required.
-
+🎥 **Watch Full Live Demo Video (3:35):** https://youtu.be/pFbfXvsebfo
 ---
 
 ## ✨ Key Features
